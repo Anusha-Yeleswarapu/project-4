@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark Grid Gallery</title>"
+  <link rel="stylesheet" href="style.css4.">
+  <style>
+    @keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: #f5f5f5;
+      padding: 2rem;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      color: #90caf9;
+      margin-bottom: 2rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 1rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.6);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: 3px solid #1e88e5;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 20px rgba(33,150,243,0.4);
+    }
+
+    @media screen and (max-width: 480px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Amber Hues of Ahmedabad</h1>
+  <section class="gallery">
+    <img src="C:\Users\yanus\OneDrive\Pictures\temple.png" alt="temple at morning">
+    <img src="C:\Users\yanus\OneDrive\Pictures\city night view.JPG" alt="night view of city from flight">
+    <img src="C:\Users\yanus\OneDrive\Pictures\sun temple.JPG" alt="mothera temple at evening">
+    <img src="C:\Users\yanus\OneDrive\Pictures\akshardam.JPG" alt="akshardham temple">
+    <img src="C:\Users\yanus\OneDrive\Pictures\garbha.JPG" alt="aesthetic lights at garbha">
+    <img src="C:\Users\yanus\OneDrive\Pictures\rani ki vav.JPG" alt="rani ki vav">
+  </section>
+</body>
+</html>
